@@ -1,4 +1,4 @@
-package tracer
+package opentracing
 
 import (
 	"context"
@@ -33,10 +33,11 @@ func finish(errors ...error) {
 // span.SetTag(tag.TagName, value)
 // defer func(){ finish(err) }()
 // Options:
-//   WithErrorLogging(logText string)        - additionally writes error to log
-//   WithEnvironment(environment string)     - sets custom environment
-//   WithOperationName(operationName string) - sets custom span operation name
-//   ExtractFrom(header http.Header)         - get trace data from given header
+//
+//	WithErrorLogging(logText string)        - additionally writes error to log
+//	WithEnvironment(environment string)     - sets custom environment
+//	WithOperationName(operationName string) - sets custom span operation name
+//	ExtractFrom(header http.Header)         - get trace data from given header
 func Trace(ctx context.Context, opts ...spanWithContextOptionModifier) (
 	context.Context,
 	Span,
