@@ -10,4 +10,6 @@ Library for management opentracing Jaeger config and connection, algo for work w
 
 ## Licence
 
-**bc-wallet-common-lib-tracer** is licensed under the [MIT](./LICENSE) License.
+**bc-wallet-common-lib-tracer** has a proprietary license.
+
+Switched to proprietary license from MIT - [CHANGELOG.MD - v0.0.4](./CHANGELOG.md)
