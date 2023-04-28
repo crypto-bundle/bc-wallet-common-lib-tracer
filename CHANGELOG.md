@@ -5,7 +5,7 @@
 ### Changed
 
 #### Switching to a proprietary license.
-License of **bc-wallet-common-lib-trace** repository changed to proprietary.
+License of **bc-wallet-common-lib-trace** repository changed to proprietary - commit revision number **1ff45924b5ac4df0a1a87de27202964e128d0b56**.
 
 Origin repository - https://github.com/crypto-bundle/bc-wallet-common-lib-tracer
 
