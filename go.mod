@@ -1,3 +1,3 @@
 module github.com/crypto-bundle/bc-wallet-common-lib-tracer
 
-go 1.19
+go 1.22
