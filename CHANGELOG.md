@@ -16,3 +16,7 @@
 * Added _CHANGELOG.md_ file
 ### Changed
 * Changed content of LICENSE file - changed license year
+
+## [v0.0.4] - 17.04.2024
+### Changed
+* Bump golang version 1.19 -> 1.22
