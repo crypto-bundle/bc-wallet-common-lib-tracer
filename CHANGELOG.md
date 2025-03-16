@@ -1,6 +1,6 @@
 # Change Log
 
-## [v0.0.6] - 11.03.2025
+## [v0.0.5] - 16.03.2025
 ### Changed
 * Added support of Go 1.23
 * Updated License
