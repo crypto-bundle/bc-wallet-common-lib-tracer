@@ -10,7 +10,7 @@ run:
   modules-download-mode: readonly
   allow-parallel-runners: true
   allow-serial-runners: true
-  go: "1.23"
+  go: "1.27"
 
 output:
   formats:
