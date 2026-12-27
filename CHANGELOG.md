@@ -1,5 +1,9 @@
 # Change Log
 
+## [v0.0.6] - 27.12.2026
+### Changed
+* Added support of Go 1.27.5
+
 ## [v0.0.5] - 16.03.2025
 ### Changed
 * Added support of Go 1.23
